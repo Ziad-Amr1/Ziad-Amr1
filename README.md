@@ -3,103 +3,144 @@
 <h1 align="center">Hi, I'm Ziad Amr 👋</h1>
 
 <p align="center">
-  Frontend Developer • UI-focused • Architecture-driven thinking
+Frontend Engineer • BIM Developer • Building tools for architecture & engineering workflows
 </p>
 
 <p align="center">
-  <a href="https://ziad-amr-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" alt="Portfolio" />
+  <a href="https://ziadamr.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" />
   </a>
   <a href="https://www.linkedin.com/in/ziadamrsaid">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://github.com/Ziad-Amr1">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
-## Table of Contents
-- [About Me](#about-me)
-- [Highlights](#highlights)
-- [Tech Stack](#tech-stack)
-- [Selected Projects](#selected-projects)
-- [How I Work](#how-i-work)
-- [Get in Touch](#get-in-touch)
-- [Quote](#quote)
+## About
+
+I build software that sits at the intersection of **user interfaces, automation, and engineering workflows**.
+
+My background in architecture influences how I think about hierarchy, spatial organization, and visual systems, while my passion for software engineering drives me to create clean, maintainable, and scalable applications.
+
+I'm particularly interested in developer tools, BIM technologies, AI-assisted workflows, and building interfaces that simplify complex technical processes.
 
 ---
 
-## About Me
-I'm a frontend developer who cares deeply about UI clarity, layout logic, and pixel-level consistency.  
-I build reusable component systems and responsive interfaces with an emphasis on spacing, alignment, and pragmatic design.  
-My background in backend and automation (Node.js, Python) informs how I structure data flow and integrate APIs.
+## What I'm Focused On
 
----
-
-## Highlights
-- UI-first mindset with focus on composition, spacing, and readability  
-- Component-driven architecture with reusability in mind  
-- Strong sense for responsive layouts and cross-browser polish  
-- Comfortable bridging frontend and backend concerns  
-- Interest in applying software practices to BIM workflows and automation  
+- Building scalable React applications
+- Designing reusable component systems
+- BIM automation with Revit & Python
+- AI-powered engineering workflows
+- Creating developer tools that save time
 
 ---
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,nodejs,python,git" />
-</p>
+### Frontend
 
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React  
-- **Styling:** Tailwind CSS, Bootstrap, PostCSS  
-- **Backend (familiar):** Node.js  
-- **Scripting & Automation:** Python  
-- **Tooling:** Vite, Git, GitHub, VS Code  
+- React
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Tailwind CSS
+- Vite
 
----
+### Backend & Automation
 
-## Selected Projects
+- Node.js
+- Python
+- REST APIs
+- MCP
 
-### BIM AI Agent (Revit + MCP)
-Experimental integration of BIM (Revit) with AI-driven workflows using Model Context Protocol (MCP).  
-Focuses on automating model data extraction and enabling engineering-oriented tools.  
-[View Repository](https://github.com/Ziad-Amr1/bim-ai-agent)
+### Engineering
 
-### LumoHub
-Component-first frontend project emphasizing clean layout systems and reusable UI primitives.  
-Demonstrates structure, consistency, and design patterns.  
-[View Repository](https://github.com/Ziad-Amr1/LumoHub)
+- Autodesk Revit
+- BIM Workflows
+- pyRevit
+- Automation
 
-### Level Up Website
-Responsive website built to practice layout composition, semantic structure, and modern UI patterns.  
-Explores component separation and accessibility basics.  
-[View Repository](https://github.com/Ziad-Amr1/Level-Up-Website)
+### Tools
 
-### Gaming Website
-Frontend-focused project highlighting interactive UI elements, animations, and responsive layouts.  
-[View Repository](https://github.com/Ziad-Amr1/Gaming-Website)
+- Git
+- GitHub
+- VS Code
 
 ---
 
-## How I Work
-- I iterate visually: prototypes → components → responsive refinement  
-- I prioritize accessible, semantic HTML and utility-first styling  
-- I prefer small, focused components with clear props and minimal side effects  
-- I use automation and scripts for repetitive tasks and build optimizations  
+# Featured Projects
+
+## BIM AI Agent
+
+An AI-assisted toolkit that connects Autodesk Revit with Large Language Models using the Model Context Protocol (MCP).
+
+Instead of chatting about BIM, the agent can interact with Revit to inspect models, execute engineering tasks, and automate repetitive workflows while keeping the user in control.
+
+**Tech**
+
+Python • Revit API • pyRevit • MCP
 
 ---
 
-## Get in Touch
-- **Portfolio:** https://ziad-amr-portfolio.netlify.app/  
-- **LinkedIn:** https://www.linkedin.com/in/ziadamrsaid  
-- **GitHub:** https://github.com/Ziad-Amr1  
+## LumoHub
 
-Open to collaborations, frontend roles, and projects at the intersection of UI and data-driven workflows.
+A modern React application focused on reusable UI architecture.
+
+Built to explore component composition, consistent design patterns, and scalable frontend structure rather than simply producing pages.
+
+**Tech**
+
+React • Tailwind CSS • Vite
 
 ---
 
-## Quote
-> *Good UI is rarely about complexity — it’s about clarity, spacing, and consistency.*
+## Level Up Website
+
+Responsive website created to practice semantic HTML, accessibility, layout systems, and responsive design techniques.
+
+---
+
+## Gaming Website
+
+Interactive frontend experience featuring animations, responsive layouts, and modern UI interactions.
+
+---
+
+# Philosophy
+
+I enjoy turning complicated workflows into software that feels intuitive.
+
+Whether I'm designing a UI, automating BIM tasks, or building developer tools, my goal is always the same:
+
+> Make complex things simple without sacrificing flexibility.
+
+---
+
+# Currently Learning
+
+- Advanced React patterns
+- TypeScript
+- Software Architecture
+- Design Systems
+- C#
+- Revit API
+- AI Engineering
+
+---
+
+# Let's Connect
+
+🌐 Portfolio
+
+💼 LinkedIn
+
+📬 Open to internships, collaborations, and engineering projects.
+
+---
+
+> "Great software isn't defined by how much it does, but by how naturally people can use it."
