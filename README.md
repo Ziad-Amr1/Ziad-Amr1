@@ -138,7 +138,7 @@ Interactive frontend experience exploring animations, responsive layouts, and mo
 
 <p align="center">
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Ziad-Amr1&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats-sigma-five.vercel.app/api?username=Ziad-Amr1&show_icons=true&theme=tokyonight&hide_border=trueَ)"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ziad-Amr1&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ziad-Amr1&theme=tokyonight&hide_border=true"/>
 
